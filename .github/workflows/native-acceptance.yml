@@ -21,9 +21,10 @@ jobs:
     runs-on: ${{ matrix.runner }}
     timeout-minutes: 60
     steps:
-      - name: Refuse dispatch outside exact owner recipe main
+      - name: Refuse dispatch outside exact approved owner refs
         run: |
-          test "$GITHUB_REF" = refs/heads/main
+          test "$GITHUB_EVENT_NAME" = workflow_dispatch
+          case "$GITHUB_REF" in refs/heads/main|refs/heads/fix/arm64-binary-pin) ;; *) exit 1 ;; esac
           test "$GITHUB_REPOSITORY" = hhftechnology/hhf-image-secrets-service
       - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
         with:

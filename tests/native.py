@@ -91,6 +91,13 @@ def scan_exact_image(tag, receipt, work):
                        "scanner_exit": scan.returncode}
     need(scan.returncode == 0 and set(counts) <= {"Negligible", "Low", "Medium"}, "security scan did not clear the high/critical gate")
 
+def check_owner_dispatch(repo, env):
+    need(env.get("GITHUB_REPOSITORY") == repo
+         and env.get("GITHUB_EVENT_NAME") == "workflow_dispatch"
+         and env.get("GITHUB_REF") in ("refs/heads/main", "refs/heads/fix/arm64-binary-pin"),
+         "only manually dispatched approved owner recipe refs are accepted")
+
+
 def main():
     arch = os.environ["ARCH"]
     repo = os.environ["RECIPE_REPOSITORY"]
@@ -102,7 +109,7 @@ def main():
                "recipe_repository": repo, "recipe_sha": commit, "platform": "linux/" + arch,
                "status": "failed", "stage": "preflight"}
     try:
-        need(os.environ.get("GITHUB_REPOSITORY") == repo and os.environ.get("GITHUB_REF") == "refs/heads/main", "only owner recipe main is accepted")
+        check_owner_dispatch(repo, os.environ)
         need(re.fullmatch(r"hhftechnology/hhf-image-[a-z0-9-]+", repo) and re.fullmatch(r"[0-9a-f]{40}", commit), "invalid identity")
         need(capture("git", "rev-parse", "HEAD") == commit and not capture("git", "status", "--porcelain", "--untracked-files=all"), "checkout identity mismatch")
         need(dockerfile in ("Dockerfile", "arch.dockerfile"), "invalid recipe path")

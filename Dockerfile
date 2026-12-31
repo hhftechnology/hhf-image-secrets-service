@@ -12,7 +12,7 @@ RUN --network=none mkdir /out && tar -xzf /tmp/release.tar.gz -C /out bao LICENS
     cmp /out/LICENSE /tmp/expected-license && \
     case "$TARGETARCH" in \
       amd64) echo '5c89a3f9548bcde54f33f2c55b7eb378814d100c63a7ce8f332ba9330f9ec04a  /out/bao' | sha256sum -c - ;; \
-      arm64) echo '30f2fd577fdb9e90962761a2722e33d26f044963e16aad790c2c63275412888  /out/bao' | sha256sum -c - ;; \
+      arm64) echo '30f2fd577fdb9e90962761a2722e33d26f044963e16aaad790c2c63275412888  /out/bao' | sha256sum -c - ;; \
       *) exit 1 ;; \
     esac && chmod 0755 /out/bao
 
