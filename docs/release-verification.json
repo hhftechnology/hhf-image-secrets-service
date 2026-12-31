@@ -27,7 +27,7 @@
     {
       "platform": "linux/arm64",
       "archive_sha256": "983ce6e4c9bc431d2f8767f72286bb4989859c3526ecc30c529d2c36a7c098b8",
-      "binary_sha256": "30f2fd577fdb9e90962761a2722e33d26f044963e16aad790c2c63275412888",
+      "binary_sha256": "30f2fd577fdb9e90962761a2722e33d26f044963e16aaad790c2c63275412888",
       "signed_upstream_spdx_sha256": "6de315563401c29cedb7dec43cc9255ec4d79d6beb9837a220adfa934d14bbd2"
     }
   ],
