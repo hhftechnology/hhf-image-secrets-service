@@ -1,0 +1,5 @@
+# Third-party notices
+
+OpenBao exact MPL-2.0 license and original copyright from the official source and both GPG-verified release assets are preserved in LICENSES/openbao-MPL-2.0-LICENSE. Exact source notices from internal/builtin/database/postgresql/scram and internal/helper/homedir are retained. Go1.27.5 matching standard library license and PATENTS are preserved. Linked reedsolomon v1.0.0 has no license file in the exact original tag or module zip; later MIT license-only direct descendant with identical ten prior source files is preserved as reedsolomon-MIT-post-v1.0.0.txt. Review legal applicability before redistribution; do not claim the original version shipped with that file.
+
+The upstream signed SPDX metadata covers 294 package records per binary, but full transitive component license/copyright/source obligations, UI assets, Alpine and CA/OS source notices, and MPL source availability remain held. There is no binary distribution approval. Original independent HHF packaging code is public for review, separate recipe license choice remains with HHF owner. Upstream OpenBao names are descriptive, not ownership or trademark authorization claims.

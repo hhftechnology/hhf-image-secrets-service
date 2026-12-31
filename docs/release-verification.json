@@ -1,0 +1,216 @@
+{
+  "schema": 1,
+  "publishable": false,
+  "source": {
+    "repository": "https://github.com/openbao/openbao",
+    "tag": "v2.7.4",
+    "revision": "d4c90227aed1b223f313500d5aaccef7c39fdc3f",
+    "github_commit_verified": true,
+    "archive_sha256": "f338490574e7ce777bb1198a7f354e27d9c0d954cb4c6e9c71a9d1fe4aef3cfc"
+  },
+  "release": {
+    "id": 487037124,
+    "immutable": true,
+    "primary_fingerprint": "66D15FDD87287219C8E15478D200CD702853E6D0",
+    "signing_subkey_fingerprint": "E617DCD4065C2AFC0B2CF7A7BA8BC08C0F691F94",
+    "checksums_sha256": "981220722918d0631b63947fd51ed25bba66ac003a99cb6d76b4d5ef86d3c9ef",
+    "checksums_gpgsig_sha256": "8a85212fd04babd50b79f2ee90452bd9324f6086d253afaab4e7f08190d543ce",
+    "gpg_checksums_artifacts_sboms_verified": true
+  },
+  "artifacts": [
+    {
+      "platform": "linux/amd64",
+      "archive_sha256": "07da74902ea02b35acf06dd5e446e02fd8dd982f82ca06a0ae6c4e27a38d0cd4",
+      "binary_sha256": "5c89a3f9548bcde54f33f2c55b7eb378814d100c63a7ce8f332ba9330f9ec04a",
+      "signed_upstream_spdx_sha256": "39932dda339ee950b23e357ebbdea562abdaa3b984a2fb4fd933cf02fde972cf"
+    },
+    {
+      "platform": "linux/arm64",
+      "archive_sha256": "983ce6e4c9bc431d2f8767f72286bb4989859c3526ecc30c529d2c36a7c098b8",
+      "binary_sha256": "30f2fd577fdb9e90962761a2722e33d26f044963e16aad790c2c63275412888",
+      "signed_upstream_spdx_sha256": "6de315563401c29cedb7dec43cc9255ec4d79d6beb9837a220adfa934d14bbd2"
+    }
+  ],
+  "actual_binary_elf": [
+    {
+      "arch": "amd64",
+      "machine": 62,
+      "interpreter": null,
+      "has_dynamic": false,
+      "size": 182192560
+    },
+    {
+      "arch": "arm64",
+      "machine": 183,
+      "interpreter": null,
+      "has_dynamic": false,
+      "size": 170958341
+    }
+  ],
+  "actual_go_buildinfo": [
+    {
+      "arch": "amd64",
+      "go": "go1.27.5",
+      "build": {
+        "-buildmode": "exe",
+        "-compiler": "gc",
+        "-ldflags": "\"-X github.com/openbao/openbao/v2/internal/version.fullVersion=2.7.4 -X github.com/openbao/openbao/v2/internal/version.GitCommit=d4c90227aed1b223f313500d5aaccef7c39fdc3f -X github.com/openbao/openbao/v2/internal/version.CommitDate=2026-12-17T15:05:40Z\"",
+        "-tags": "ui",
+        "CGO_ENABLED": "0",
+        "GOARCH": "amd64",
+        "GOOS": "linux",
+        "GOAMD64": "v1",
+        "vcs": "git",
+        "vcs.revision": "d4c90227aed1b223f313500d5aaccef7c39fdc3f",
+        "vcs.time": "2026-12-17T21:05:40Z",
+        "vcs.modified": "false"
+      },
+      "module": "path\tgithub.com/openbao/openbao/v2",
+      "dependency_count": 291
+    },
+    {
+      "arch": "arm64",
+      "go": "go1.27.5",
+      "build": {
+        "-buildmode": "exe",
+        "-compiler": "gc",
+        "-ldflags": "\"-X github.com/openbao/openbao/v2/internal/version.fullVersion=2.7.4 -X github.com/openbao/openbao/v2/internal/version.GitCommit=d4c90227aed1b223f313500d5aaccef7c39fdc3f -X github.com/openbao/openbao/v2/internal/version.CommitDate=2026-12-17T15:05:40Z\"",
+        "-tags": "ui",
+        "CGO_ENABLED": "0",
+        "GOARCH": "arm64",
+        "GOOS": "linux",
+        "GOARM64": "v8.0",
+        "vcs": "git",
+        "vcs.revision": "d4c90227aed1b223f313500d5aaccef7c39fdc3f",
+        "vcs.time": "2026-12-17T21:05:40Z",
+        "vcs.modified": "false"
+      },
+      "module": "path\tgithub.com/openbao/openbao/v2",
+      "dependency_count": 291
+    }
+  ],
+  "go_source_lock_and_upstream_sbom": [
+    {
+      "arch": "amd64",
+      "linked_modules": 291,
+      "matched_source_go_sum": 287,
+      "not_matched": [
+        {
+          "module": "github.com/boltdb/bolt",
+          "version": "v1.3.1",
+          "h1": null,
+          "in_source_go_sum": false,
+          "replaced": true
+        },
+        {
+          "module": "github.com/openbao/openbao/api/auth/kubernetes/v2",
+          "version": "v2.0.1",
+          "h1": null,
+          "in_source_go_sum": false,
+          "replaced": true
+        },
+        {
+          "module": "github.com/openbao/openbao/api/v2",
+          "version": "v2.7.0",
+          "h1": null,
+          "in_source_go_sum": false,
+          "replaced": true
+        },
+        {
+          "module": "github.com/openbao/openbao/sdk/v2",
+          "version": "v2.6.2",
+          "h1": null,
+          "in_source_go_sum": false,
+          "replaced": true
+        }
+      ],
+      "sbom_format": "SPDX-2.3",
+      "sbom_components": 294,
+      "sbom_keys": [
+        "spdxVersion",
+        "dataLicense",
+        "SPDXID",
+        "name",
+        "documentNamespace",
+        "creationInfo",
+        "packages",
+        "files",
+        "hasExtractedLicensingInfos",
+        "relationships"
+      ]
+    },
+    {
+      "arch": "arm64",
+      "linked_modules": 291,
+      "matched_source_go_sum": 287,
+      "not_matched": [
+        {
+          "module": "github.com/boltdb/bolt",
+          "version": "v1.3.1",
+          "h1": null,
+          "in_source_go_sum": false,
+          "replaced": true
+        },
+        {
+          "module": "github.com/openbao/openbao/api/auth/kubernetes/v2",
+          "version": "v2.0.1",
+          "h1": null,
+          "in_source_go_sum": false,
+          "replaced": true
+        },
+        {
+          "module": "github.com/openbao/openbao/api/v2",
+          "version": "v2.7.0",
+          "h1": null,
+          "in_source_go_sum": false,
+          "replaced": true
+        },
+        {
+          "module": "github.com/openbao/openbao/sdk/v2",
+          "version": "v2.6.2",
+          "h1": null,
+          "in_source_go_sum": false,
+          "replaced": true
+        }
+      ],
+      "sbom_format": "SPDX-2.3",
+      "sbom_components": 294,
+      "sbom_keys": [
+        "spdxVersion",
+        "dataLicense",
+        "SPDXID",
+        "name",
+        "documentNamespace",
+        "creationInfo",
+        "packages",
+        "files",
+        "hasExtractedLicensingInfos",
+        "relationships"
+      ]
+    }
+  ],
+  "four_declared_local_replacements": {
+    "github.com/boltdb/bolt": "./internal/helper/stubbolt",
+    "github.com/openbao/openbao/api/auth/kubernetes/v2": "./api/auth/kubernetes",
+    "github.com/openbao/openbao/api/v2": "./api",
+    "github.com/openbao/openbao/sdk/v2": "./sdk"
+  },
+  "reedsolomon_license_followup": {
+    "linked_version": "v1.0.0",
+    "linked_commit": "5441098c575e61f884a016a3398726d2295fa995",
+    "linked_h1": "h1:x1h/Ej/uJnNu8jaX7GLHBWmZKCAWjEJTetkqaabr4B0=",
+    "linked_source_zip_sha256": "a834afc29e46619d86583af9115a16bb16b6e4617211a2d02d01a5d39b5bb2f7",
+    "license_only_direct_descendant": "c5f4bc9af094852b52e593a5f964647c43028c51",
+    "later_archive_sha256": "81670e32120dc5c43bf72ebd394c8532ab2c060a11842576fd4974cdcc6ce5c9",
+    "all_ten_prior_source_files_byte_identical": true,
+    "only_added_file": "LICENSE",
+    "license_sha256": "58fb0c85bfc183bad46c47dd38ac17e3372d86c1fcb65bce880fa1d964424f69",
+    "applicability_review": "HOLD"
+  },
+  "limits": [
+    "Not a reproducible source build or a fresh independent final-image SBOM/vulnerability gate",
+    "Signed upstream SPDX has 294 package records per architecture; binary embeds UI, no separate frontend inventory established",
+    "Full corresponding source and component notice review, including later MIT applicability, held before distribution",
+    "True hosted native AMD64/ARM64 final candidate checks pending"
+  ]
+}
